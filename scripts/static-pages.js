@@ -15,7 +15,7 @@ export function staticPages() {
 		configResolved(resolved) {
 			config = resolved;
 		},
-		closeBundle() {
+		writeBundle() {
 			const outDir = path.resolve(config.root, config.build.outDir);
 			const base = config.base;
 			const site = readJson(config.root, 'site.json');

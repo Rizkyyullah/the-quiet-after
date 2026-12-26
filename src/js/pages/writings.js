@@ -1,4 +1,4 @@
-import { getPoems, CATEGORIES, toSlug } from '../data.js';
+import { getPoems, getCategories, toSlug } from '../data.js';
 import {
 	esc,
 	icons,
@@ -32,8 +32,9 @@ const row = (poem, i) => `
 export async function render(main, { params }) {
 	const poems = await getPoems();
 	let query = params.get('q') ?? '';
+	const categories = await getCategories();
 	let category =
-		CATEGORIES.find(c => toSlug(c) === params.get('category')) ?? 'All';
+		categories.find(c => toSlug(c) === params.get('category')) ?? 'All';
 
 	main.innerHTML = `
     <section class="shell pb-16 pt-36 sm:pt-48" aria-labelledby="writings-title">
@@ -47,7 +48,7 @@ export async function render(main, { params }) {
 
       <div class="mt-20 flex flex-col gap-8 border-y border-charcoal py-6 lg:flex-row lg:items-center lg:justify-between">
         <div role="group" aria-label="Filter by category" class="-mx-1 flex flex-wrap gap-2">
-          ${['All', ...CATEGORIES]
+          ${['All', ...categories]
 						.map(
 							c =>
 								`<button type="button" class="chip" data-category="${esc(c)}" aria-pressed="false" data-testid="category-filter-${toSlug(c)}">${esc(c)}</button>`,

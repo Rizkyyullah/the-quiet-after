@@ -19,13 +19,10 @@ function load(name) {
 	return cache.get(name);
 }
 
-async function getCategories() {
+export async function getCategories() {
 	const poems = await getPoems();
-
 	return [...new Set(poems.map(poem => poem.category))];
 }
-
-export const CATEGORIES = await getCategories();
 
 export const getSite = () => load('site');
 
