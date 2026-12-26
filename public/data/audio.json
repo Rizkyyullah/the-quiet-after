@@ -1,0 +1,36 @@
+{
+	"ambient": [
+		{
+			"id": "midnight-rain",
+			"title": "Midnight Rain",
+			"mood": "Rain against a dark window",
+			"generator": "rain",
+			"src": null,
+			"license": "Original — generated in the browser"
+		},
+		{
+			"id": "into-the-unknown",
+			"title": "Into the Unknown",
+			"mood": "Low drones and distant air",
+			"generator": "drone",
+			"src": null,
+			"license": "Original — generated in the browser"
+		},
+		{
+			"id": "the-last-shore",
+			"title": "The Last Shore",
+			"mood": "A slow tide, far away",
+			"generator": "shore",
+			"src": null,
+			"license": "Original — generated in the browser"
+		},
+		{
+			"id": "forgotten-letters",
+			"title": "Forgotten Letters",
+			"mood": "Dust, room tone and a bell",
+			"generator": "letters",
+			"src": null,
+			"license": "Original — generated in the browser"
+		}
+	]
+}

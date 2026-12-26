@@ -1,0 +1,305 @@
+{
+	"poems": [
+		{
+			"id": "001",
+			"slug": "the-things-silence-knows",
+			"title": "The Things Silence Knows",
+			"category": "Existence",
+			"description": "On the questions that were never meant to be answered, and the quiet that stays behind when we finally stop asking.",
+			"publishedAt": "2026-12-24",
+			"featured": true,
+			"readingTime": "1 min read",
+			"cover": {
+				"src": "assets/images/shore.webp",
+				"alt": "Monochrome photograph of dark waves breaking against a lone rock in heavy sea mist.",
+				"credit": "Photograph via Unsplash"
+			},
+			"narration": {
+				"src": "assets/audio/narration/the-things-silence-knows.wav",
+				"duration": 78,
+				"sync": { "src": "assets/audio/narration/the-things-silence-knows.vtt" }
+			},
+			"ambientTrack": "midnight-rain",
+			"stanzas": [
+				[
+					"I have spent years trying to understand the world,",
+					"only to discover",
+					"that the world was never asking to be understood."
+				],
+				[
+					"The rain falls without explanation.",
+					"The stars disappear without regret.",
+					"And people leave,",
+					"even when they once promised to stay."
+				],
+				[
+					"Perhaps that is what growing older means—",
+					"learning that not every question",
+					"deserves an answer,",
+					"not every wound",
+					"needs an audience,",
+					"and not every silence",
+					"is empty."
+				],
+				[
+					"There are things I never learned to say.",
+					"Names I no longer speak.",
+					"Memories I no longer visit,",
+					"yet somehow,",
+					"they still know the way home."
+				],
+				[
+					"I used to fear being alone.",
+					"Now I fear something else:",
+					"becoming someone",
+					"I no longer recognize",
+					"just to avoid it."
+				],
+				[
+					"So let the night remain unanswered.",
+					"Let the past keep its distance.",
+					"I have stopped asking the darkness",
+					"to explain itself."
+				],
+				[
+					"Some things are not meant to be solved.",
+					"Some things",
+					"are simply meant to be felt."
+				]
+			]
+		},
+		{
+			"id": "002",
+			"slug": "a-house-called-memory",
+			"title": "A House Called Memory",
+			"category": "Family",
+			"description": "A reflection on family, the quiet warmth of home, and the memories that remain long after time has passed. Through the image of a house, this poem explores the people, moments, and feelings we carry within us — even when we can no longer return to where they began.",
+			"publishedAt": "2026-12-24",
+			"featured": true,
+			"readingTime": "2 min read",
+			"cover": {
+				"src": "assets/images/house.avif",
+				"alt": "An old, quiet house hallway with warm light falling through an open doorway, evoking nostalgia and memories of home.",
+				"credit": "Photograph via Unsplash"
+			},
+			"narration": {
+				"src": "assets/audio/narration/a-house-called-memory.wav",
+				"duration": 135,
+				"sync": { "src": "assets/audio/narration/a-house-called-memory.vtt" }
+			},
+			"ambientTrack": "midnight-rain",
+			"stanzas": [
+				["There is a house I carry within me."],
+				[
+					"It has no address,",
+					"no windows I can open,",
+					"no door I can return through."
+				],
+				["Yet somehow,", "I know every corner of it."],
+				[
+					"I remember the sound of footsteps",
+					"crossing the floor",
+					"the quiet conversations after dinner,",
+					"the familiar voices",
+					"calling my name from another room."
+				],
+				[
+					"I remember the kitchen,",
+					"where ordinary meals",
+					"somehow tasted like everything",
+					"would be alright."
+				],
+				[
+					"There were days",
+					"when the walls felt too small,",
+					"when words became heavier",
+					"than the silence between us."
+				],
+				[
+					"We argued.",
+					"We misunderstood.",
+					"Sometimes, we hurt each other",
+					"without knowing how deeply."
+				],
+				[
+					"And still,",
+					"we shared the same roof,",
+					"the same table,",
+					"the same passing seasons."
+				],
+				[
+					"Growing older taught me",
+					"that family is not always",
+					"a place without pain."
+				],
+				[
+					"Sometimes,",
+					"it is a collection of imperfect people",
+					"trying to love each other",
+					"with what little they know."
+				],
+				["One day,", "the rooms may grow quieter."],
+				[
+					"The chairs may remain empty.",
+					"The familiar voices",
+					"may become memories",
+					"I have to close my eyes to hear."
+				],
+				[
+					"And perhaps,",
+					"that is the hardest part of leaving home,",
+					"realizing that the people",
+					"who once made the world feel small",
+					"were the same people",
+					"who made it feel safe."
+				],
+				["I do not know", "how much time we have left", "under the same sky."],
+				[
+					"But if life takes me",
+					"far beyond those familiar walls,",
+					"there will always be a place",
+					"I return to in silence."
+				],
+				[
+					"Not a building.",
+					"Not a street.",
+					"But every voice,",
+					"every imperfect moment,",
+					"every little thing",
+					"I once took for granted."
+				],
+				[
+					"Somewhere inside me,",
+					"there is still a house.",
+					"And its name",
+					"is Memory."
+				]
+			]
+		},
+		{
+			"id": "003",
+			"slug": "the-weight-of-becoming",
+			"title": "The Weight Of Becoming",
+			"category": "Identity",
+			"description": "We become many people just to survive. This is about finding which one is truly ours, and having the courage to remain unfinished.",
+			"publishedAt": "2026-12-25",
+			"featured": true,
+			"readingTime": "2 min read",
+			"cover": {
+				"src": "assets/images/identity.avif",
+				"alt": "Who are you?",
+				"credit": "Photograph via Unsplash"
+			},
+			"narration": {
+				"src": "assets/audio/narration/the-weight-of-becoming.wav",
+				"duration": 145,
+				"sync": { "src": "assets/audio/narration/the-weight-of-becoming.vtt" }
+			},
+			"ambientTrack": "the-last-shore",
+			"stanzas": [
+				[
+					"I used to think",
+					"becoming someone",
+					"meant finding the person",
+					"I was always meant to be."
+				],
+				[
+					"As if somewhere beneath my skin,",
+					"there was a finished version of me,",
+					"waiting patiently",
+					"to be discovered."
+				],
+				[
+					"But growing older",
+					"has taught me otherwise.",
+					"I have been many people",
+					"just to survive different seasons."
+				],
+				[
+					"The quiet one",
+					"who swallowed his words.",
+					"The strong one",
+					"who never admitted he was tired.",
+					"The one who smiled",
+					"when there was nothing",
+					"to be happy about."
+				],
+				[
+					"And the one",
+					"who became everything",
+					"others expected him to be,",
+					"until he could barely remember",
+					"what he wanted for himself."
+				],
+				[
+					"Sometimes, I look at the person in the mirror",
+					"and wonder how much of him is truly mine.",
+					"How many of his fears",
+					"were inherited?",
+					"How many of his dreams",
+					"were borrowed?"
+				],
+				[
+					"How many pieces of his identity",
+					"were shaped by people",
+					"who never stayed long enough",
+					"to understand him?"
+				],
+				[
+					"Perhaps identity",
+					"is not something we find.",
+					"Perhaps it is something",
+					"we build quietly,",
+					"through every decision",
+					"we make when no one is watching."
+				],
+				[
+					"Through the things we refuse to become.",
+					"Through the mistakes",
+					"we learn not to repeat.",
+					"Through the courage",
+					"to disappoint others",
+					"rather than abandon ourselves."
+				],
+				[
+					"And maybe, that is why becoming",
+					"feels so heavy.",
+					"Because every version of ourselves",
+					"we leave behind",
+					"asks to be remembered."
+				],
+				[
+					"I am not the person",
+					"I was yesterday.",
+					"I am not yet the person",
+					"I hope to become."
+				],
+				[
+					"And for once,",
+					"I am learning",
+					"not to be afraid of that distance.",
+					"I do not need",
+					"to have myself figured out."
+				],
+				["I only need", "to keep choosing", "who I want to be."],
+				[
+					"Even if it takes years.",
+					"Even if I have to begin again.",
+					"Even if, along the way,",
+					"I become someone",
+					"I never imagined."
+				],
+				[
+					"Perhaps becoming",
+					"was never about reaching",
+					"a final version of myself."
+				],
+				[
+					"Perhaps it was always",
+					"about having the courage",
+					"to remain unfinished."
+				]
+			]
+		}
+	]
+}

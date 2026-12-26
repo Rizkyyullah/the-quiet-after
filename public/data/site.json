@@ -1,0 +1,57 @@
+{
+	"name": "The Quiet After",
+	"tagline": "Some things are better heard in silence.",
+	"description": "The Quiet After is a personal poetry archive by Auren Voss — philosophical, reflective poems to read slowly, hear in the author's own voice, and keep company with quiet ambient sound.",
+	"siteUrl": "https://example.com",
+	"ogImage": "assets/images/hero.webp",
+	"author": {
+		"pseudonym": "M.A.R.I.A.M"
+	},
+	"heroIntro": "Poems on existence, feeling and the inner weather — to be read slowly, or heard in the voice that wrote them.",
+	"statement": "I do not write to explain the dark. I write to sit beside it a while, long enough to hear what it was never going to say out loud.",
+	"marquee": [
+		"The rain falls without explanation.",
+		"Not every silence is empty.",
+		"They still know the way home.",
+		"Let the past keep its distance.",
+		"Some things are simply meant to be felt."
+	],
+	"about": {
+		"headline": ["A room for", "what remains."],
+		"intro": "The Quiet After is an archive of poems written in the hour when the noise has gone and something smaller, truer, begins to speak.",
+		"philosophy": [
+			"Most of life is loud. It asks us to answer quickly, to perform our feelings, to turn every ache into a lesson. These poems ask for the opposite: a little time, a little dark, and the patience to let a thought stay unfinished.",
+			"Nothing here is meant to be solved. A poem is not a puzzle with a correct answer — it is a place to stand for a moment, and notice what you already knew."
+		],
+		"name": [
+			"After a storm, after an argument, after someone leaves the room — there is a particular quiet. It is not empty. It is full of everything that has just happened and has not yet been named.",
+			"That is the hour these poems come from, and the hour they are meant to be read in."
+		],
+		"principles": [
+			{
+				"title": "Restraint over spectacle",
+				"text": "Say less, and trust the reader with the rest."
+			},
+			{
+				"title": "Honesty over comfort",
+				"text": "Not every wound needs healing on the page. Some only need to be seen."
+			},
+			{
+				"title": "Clarity in the metaphor",
+				"text": "Images should open a door, not hide one."
+			},
+			{
+				"title": "Silence is part of the poem",
+				"text": "The white space, the pause, the breath between lines — they are written too."
+			}
+		],
+		"pseudonymNote": "M.A.R.I.A.M is a pen name. The work is meant to stand on its own, without a face, a biography or a following — only the words, and the voice that carries them.",
+		"manifesto": [
+			"We will not hurry.",
+			"We will not explain what was meant to be felt.",
+			"We will leave room in every line for the reader to arrive.",
+			"We will speak quietly, and trust that quiet carries.",
+			"We will let the night remain unanswered."
+		]
+	}
+}
